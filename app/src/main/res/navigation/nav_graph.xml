@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    app:startDestination="@id/mainFragment">
+
+    <fragment
+        android:id="@+id/settingsHomepage"
+        android:name="com.kaerushi.afterlifeproject.fragment.settings.SettingsHomepage"
+        android:label="SettingsHomepage"
+        tools:layout="@layout/fragment_settings_homepage" />
+
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.kaerushi.afterlifeproject.fragment.MainFragment"
+        android:label="MainFragment"
+        tools:layout="@layout/fragment_main">
+        <action
+            android:id="@+id/action_mainFragment_to_settingsHomepage"
+            app:destination="@id/settingsHomepage"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"
+            app:popUpTo="@id/mainFragment"
+            app:popUpToInclusive="false"/>
+    </fragment>
+</navigation>

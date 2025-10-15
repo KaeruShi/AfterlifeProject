@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.textview.MaterialTextView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/title"
+    style="@style/TextAppearance.Material3.TitleMedium"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:textColor="?attr/colorPrimary"
+    android:paddingHorizontal="@dimen/content_side_margin"
+    android:layout_marginStart="6dp"
+    android:layout_marginTop="16dp"
+    android:layout_marginBottom="6dp"/>

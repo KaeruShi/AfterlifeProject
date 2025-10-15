@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="ExpandedHomepageTitle">
+        <item name="android:textColor">@color/transparent</item>
+        <item name="android:text"> </item>
+    </style>
+    <style name="CollapsedHomepageTitle">
+        <item name="android:textColor">?attr/colorOnSurfaceInverse</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+
+</resources>

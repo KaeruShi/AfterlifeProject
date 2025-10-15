@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.kaerushi.afterlifeproject.preference.AflPreferenceCategory android:title="Settings">
+        <com.kaerushi.afterlifeproject.preference.AflPreference
+            android:title="Homepage A"
+            android:summary="Show settings homepage interface"
+            android:key="settings_homepage"
+            app:iconSpaceReserved="false"
+            app:aflBackground="@drawable/container_top"/>
+        <com.kaerushi.afterlifeproject.preference.AflPreference
+            android:title="Homepage B"
+            android:summary="Show settings homepage interface"
+            android:key="settings_homepage_b"
+            app:iconSpaceReserved="false"/>
+        <com.kaerushi.afterlifeproject.preference.AflPreference
+            android:title="Homepage C"
+            android:summary="Show settings homepage interface"
+            android:key="settings_homepage_c"
+            app:iconSpaceReserved="false"
+            app:allowDividerBelow="false"
+            app:aflBackground="@drawable/container_bottom"/>
+    </com.kaerushi.afterlifeproject.preference.AflPreferenceCategory>
+    <com.kaerushi.afterlifeproject.preference.AflPreferenceCategory android:title="Quick Settings">
+        <com.kaerushi.afterlifeproject.preference.AflPreference
+            android:title="QS Header Style A"
+            android:summary="Show qs header interface"
+            app:iconSpaceReserved="false"
+            app:aflBackground="@drawable/container_top"/>
+        <com.kaerushi.afterlifeproject.preference.AflPreference
+            android:title="QS Header Style B"
+            android:summary="Show qs header interface"
+            app:iconSpaceReserved="false"/>
+        <com.kaerushi.afterlifeproject.preference.AflPreference
+            android:title="QS Header Style C"
+            android:summary="Show qs header interface"
+            app:iconSpaceReserved="false"
+            app:allowDividerBelow="false"
+            app:aflBackground="@drawable/container_bottom"/>
+    </com.kaerushi.afterlifeproject.preference.AflPreferenceCategory>
+</androidx.preference.PreferenceScreen>
